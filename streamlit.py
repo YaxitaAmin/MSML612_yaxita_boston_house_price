@@ -19,7 +19,7 @@ X = df.drop('MEDV', axis=1).values
 Y = df['MEDV'].values
 scaler.fit(X)
 
-st.title("boston house price predictor")
+st.title("boston house price predictor-created by yaxita")
 st.sidebar.header("input house features")
 crim    = st.sidebar.slider("crime rate",0.0,  90.0, float(df["CRIM"].mean()))
 zn      = st.sidebar.slider("residential land zoned (%)",0.0, 100.0, float(df["ZN"].mean()))
